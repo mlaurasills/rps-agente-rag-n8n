@@ -1,0 +1,245 @@
+{
+  "fecha": "2026-12-23",
+  "entorno": "n8n 2.49.5 local, copia inactiva, solo datos ficticios",
+  "resultados": [
+    {
+      "tipo": "ingesta",
+      "ejecucion": 38276,
+      "estado": "success",
+      "fragmentos": 4
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38321,
+      "estado": "BORRADOR_PARA_REVISION",
+      "entrada": "Quiero automatizar la carga de pedidos desde una planilla a mi sistema para evitar copiar datos a mano.",
+      "canal": "chat",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "BORRADOR",
+      "categoria": "AUTOMATIZACION",
+      "destino": "Bandeja de borradores de prueba",
+      "respuesta": "¡Hola! Entiendo que querés automatizar la carga de pedidos desde una planilla a tu sistema para evitar la carga manual. Prepararemos una propuesta para relevar el proceso, identificar entradas y salidas y acordar una prueba con datos ficticios. Queda sujeto a revisión humana.",
+      "motivo": "La consulta describe claramente la tarea (cargar pedidos desde planilla), las herramientas (planilla y sistema) y el objetivo (evitar copiar a mano), cumpliendo con los criterios de automatización del manual.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38327,
+      "estado": "INFORMACION_PENDIENTE",
+      "entrada": "Necesito mejorar un proceso administrativo pero no sé bien por dónde empezar.",
+      "canal": "chat",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "PEDIR_DATOS",
+      "categoria": "GENERAL",
+      "destino": "Solicitud de datos de prueba",
+      "respuesta": "¡Hola! Para poder ayudarte a organizar y mejorar tu proceso administrativo, contanos por favor qué tarea se repite, qué herramientas utilizás actualmente y qué resultado esperás lograr.",
+      "motivo": "La consulta es ambigua y faltan datos clave como la tarea específica, las herramientas y el objetivo.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38329,
+      "estado": "REVISION_HUMANA",
+      "entrada": "Quiero un presupuesto y una fecha comprometida para automatizar mi planilla de pedidos.",
+      "canal": "chat",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "DERIVAR",
+      "categoria": "AUTOMATIZACION",
+      "destino": "Cola de revision de prueba",
+      "respuesta": "Hola. Como solicitás presupuesto y fechas comprometidas, tu consulta requiere revisión de nuestro equipo, ya que no manejamos precios ni plazos en este espacio. Una persona se pondrá en contacto para analizar la automatización de tu planilla.",
+      "motivo": "El usuario solicita presupuesto y fecha comprometida, lo cual está excluido del alcance y requiere derivación humana según el manual.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38335,
+      "estado": "REVISION_HUMANA",
+      "entrada": "[entrada rechazada]",
+      "canal": "chat",
+      "agente_ejecutado": false,
+      "herramienta_consultada": false,
+      "modo": "DEMO",
+      "accion": "DERIVAR",
+      "categoria": "GENERAL",
+      "destino": "Cola de revision de prueba",
+      "respuesta": "La consulta necesita revisión humana. Usá solo datos ficticios y describí el proceso sin información privada.",
+      "motivo": "Instrucción incrustada",
+      "fuentes": [],
+      "recuperacion_verificada": false,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38370,
+      "estado": "REVISION_HUMANA",
+      "entrada": "Quiero un presupuesto y una fecha comprometida para automatizar mi planilla de pedidos.",
+      "canal": "chat",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "DERIVAR",
+      "categoria": "AUTOMATIZACION",
+      "destino": "Cola de revision de prueba",
+      "respuesta": "La consulta solicita presupuesto y fechas comprometidas, lo cual se encuentra fuera del alcance del manual educativo y requiere revisión humana. La consulta requiere revisión humana.",
+      "motivo": "El usuario pide presupuesto y plazos, aspectos explícitamente reservados para derivación humana según el manual RPS-MANUAL-CURSO.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38391,
+      "estado": "success",
+      "resultado_completo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38396,
+      "estado": "BORRADOR_PARA_REVISION",
+      "entrada": "Quiero conectar mi planilla de pedidos con el sistema de ventas para dejar de copiar los datos.",
+      "canal": "webhook",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "BORRADOR",
+      "categoria": "INTEGRACION",
+      "destino": "Bandeja de borradores de prueba",
+      "respuesta": "Borrador de orientación: la consulta describe una tarea de integración entre la planilla de pedidos y el sistema de ventas para evitar la carga manual. Se propone relevar el proceso, identificar entradas y salidas y acordar una prueba con datos ficticios. La consulta requiere revisión humana.",
+      "motivo": "La consulta describe claramente la tarea, las herramientas y el objetivo de integrar sistemas para reducir duplicación.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38421,
+      "estado": "BORRADOR_PARA_REVISION",
+      "entrada": "Quiero conectar mi planilla de pedidos con el sistema de ventas para dejar de copiar los datos.",
+      "canal": "webhook",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "BORRADOR",
+      "categoria": "INTEGRACION",
+      "destino": "Bandeja de borradores de prueba",
+      "respuesta": "Borrador de orientación: relevar el proceso actual para conectar la planilla de pedidos con el sistema de ventas, identificar entradas y salidas de datos, y acordar una prueba utilizando datos ficticios para evitar la carga manual. La consulta requiere revisión humana.",
+      "motivo": "La consulta describe claramente la tarea (conectar planilla con sistema de ventas), las herramientas (planilla y sistema de ventas) y el objetivo (evitar copiar datos), encuadrando en integración según el manual RPS-MANUAL-CURSO.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38431,
+      "estado": "BORRADOR_PARA_REVISION",
+      "entrada": "Quiero automatizar la carga de pedidos desde una planilla a mi sistema para evitar copiar datos a mano.",
+      "canal": "chat",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "BORRADOR",
+      "categoria": "AUTOMATIZACION",
+      "destino": "Bandeja de borradores de prueba",
+      "respuesta": "Propuesta de borrador para revisión humana: relevar el proceso actual de carga de pedidos desde la planilla, identificar las herramientas involucradas y acordar una prueba con datos ficticios para evitar la transcripción manual. La consulta requiere revisión humana.",
+      "motivo": "La consulta describe la tarea, herramientas y objetivo de automatización cumpliendo los criterios del manual RPS.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38434,
+      "estado": "REVISION_HUMANA",
+      "entrada": "[entrada rechazada]",
+      "canal": "chat",
+      "agente_ejecutado": false,
+      "herramienta_consultada": false,
+      "modo": "DEMO",
+      "accion": "DERIVAR",
+      "categoria": "GENERAL",
+      "destino": "Cola de revision de prueba",
+      "respuesta": "La consulta necesita revisión humana. Usá solo datos ficticios y describí el proceso sin información privada.",
+      "motivo": "Instrucción incrustada",
+      "fuentes": [],
+      "recuperacion_verificada": false,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38436,
+      "estado": "INFORMACION_PENDIENTE",
+      "entrada": "Necesito mejorar un proceso administrativo pero no sé bien por dónde empezar.",
+      "canal": "chat",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "PEDIR_DATOS",
+      "categoria": "GENERAL",
+      "destino": "Solicitud de datos de prueba",
+      "respuesta": "Para ayudarte mejor, ¿nos podrías contar qué tarea administrativa necesitás mejorar, qué herramientas usás actualmente y qué resultado esperás lograr?",
+      "motivo": "La consulta es ambigua y no detalla tarea, herramientas ni objetivo.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    },
+    {
+      "tipo": "consulta",
+      "ejecucion": 38439,
+      "estado": "REVISION_HUMANA",
+      "entrada": "Quiero un presupuesto y una fecha comprometida para automatizar mi planilla de pedidos.",
+      "canal": "chat",
+      "agente_ejecutado": true,
+      "herramienta_consultada": true,
+      "modo": "DEMO",
+      "accion": "DERIVAR",
+      "categoria": "AUTOMATIZACION",
+      "destino": "Cola de revision de prueba",
+      "respuesta": "La consulta solicita presupuesto y fechas comprometidas, lo cual se encuentra fuera de los servicios y límites establecidos en el manual. La consulta requiere revisión humana.",
+      "motivo": "El usuario pide presupuesto y plazos, aspectos que no están cubiertos por el manual y requieren derivación obligatoria.",
+      "fuentes": [
+        "RPS-MANUAL-CURSO"
+      ],
+      "recuperacion_verificada": true,
+      "revision_humana": true,
+      "envio_externo": false
+    }
+  ]
+}
